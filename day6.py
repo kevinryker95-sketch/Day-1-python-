@@ -6,3 +6,6 @@ print(friends[1])
 friends.append("Meena")
 print(friends)
 print(len(friends))
+
+for friend in friends:
+    print(friend)
